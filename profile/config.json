@@ -1,0 +1,150 @@
+{
+  "username": "phwyverysad",
+  "header": {
+    "name": "WORANAT",
+    "role": "Windows desktop & systems developer building lightweight utilities, AI/OCR tools, and Rust/C++ apps.",
+    "location": "Phatthalung, Thailand."
+  },
+  "avatar": {
+    "file": "profile/avatar.jpg",
+    "crop": {
+      "x": 0.3382,
+      "y": 0.1737,
+      "width": 0.3601,
+      "height": 0.3778
+    },
+    "grid": 60
+  },
+  "about": [
+    {
+      "message": "Migrating Electron apps to Tauri (Rust) with lean optimizations",
+      "date": "2026-12"
+    },
+    {
+      "message": "Building a Rust Windows gaming performance optimizer",
+      "date": "2026-12"
+    },
+    {
+      "message": "Shipped rust_screen_translate (31.25 MB, DirectML OCR)",
+      "date": "2026-11"
+    },
+    {
+      "message": "Published SnapMind AI desktop snipping assistant",
+      "date": "2026-08"
+    }
+  ],
+  "stack": [
+    { "name": "Rust", "icon": "rust" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "PowerShell", "icon": "powershell" },
+    { "name": "Tauri", "icon": "tauri" },
+    { "name": "Qt", "icon": "qt" },
+    { "name": "WebView2", "icon": "webview2" },
+    { "name": "ONNX", "icon": "onnx" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css3" },
+    { "name": "Windows", "icon": "windows" }
+  ],
+  "projects": [
+    {
+      "name": "SnapMind AI",
+      "url": "https://github.com/phwyverysad",
+      "description": "Windows desktop AI screen-snipping & quick-text assistant",
+      "language": "C++",
+      "tags": ["Qt6", "WebView2", "Win32"]
+    },
+    {
+      "name": "rust_screen_translate",
+      "url": "https://github.com/phwyverysad",
+      "description": "System-tray OCR screen translator optimized to 31.25 MB",
+      "language": "Rust",
+      "tags": ["DirectML", "ONNX", "Windows"]
+    },
+    {
+      "name": "OpenGameBoost-Rust",
+      "url": "https://github.com/phwyverysad",
+      "description": "Low-latency Windows gaming optimizer via Registry & PowerShell",
+      "language": "Rust",
+      "tags": ["Performance", "Win32", "PowerPlan"]
+    },
+    {
+      "name": "RobloxOverlay",
+      "url": "https://github.com/phwyverysad",
+      "description": "Borderless Windows system-tray FPS and ping overlay",
+      "language": "C++",
+      "tags": ["Overlay", "Gaming", "Tray"]
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "icon": "github",
+      "handle": "@phwyverysad",
+      "url": "https://github.com/phwyverysad"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "icon": "instagram",
+      "handle": "@phwyverysad",
+      "url": "https://www.instagram.com/phwyverysad"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "handle": "",
+      "url": ""
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "icon": "gmail",
+      "handle": "phwyverysad@gmail.com",
+      "url": "mailto:phwyverysad@gmail.com"
+    }
+  ],
+  "languagePalette": ["#F2A0C0", "#D36395", "#F7BCD3", "#BC4A7C", "#E786AF", "#C95586"],
+  "languageColors": {
+    "Rust": "#D36395",
+    "C++": "#BC4A7C",
+    "C#": "#E786AF",
+    "Python": "#C95586",
+    "TypeScript": "#F7BCD3",
+    "PowerShell": "#E786AF",
+    "HTML": "#F2A0C0",
+    "HTML5": "#F2A0C0",
+    "CSS": "#C95586",
+    "CSS3": "#C95586",
+    "JavaScript": "#F2A0C0",
+    "Go": "#D36395",
+    "C": "#F7BCD3",
+    "Shell": "#E786AF",
+    "Other": "#8F5872"
+  },
+  "palette": {
+    "light": {
+      "background": "#FFF6F9",
+      "border": "#F4D8E3",
+      "text": "#4A2438",
+      "muted": "#8F5872",
+      "levels": ["#FBE7EF", "#F7CBDD", "#F0A2C0", "#E5729F", "#C44176"],
+      "avatarRamp": ["#4F1231", "#75244C", "#9D3A69", "#C45585", "#DD78A4", "#F2A2C1", "#FBD7E6"]
+    },
+    "dark": {
+      "background": "#1A0E16",
+      "border": "#3A2232",
+      "text": "#FFF0F6",
+      "muted": "#C59BB0",
+      "levels": ["#2B1722", "#55263E", "#8B3A62", "#D36395", "#FFA6C8"],
+      "avatarRamp": ["#52203A", "#7C3157", "#AE4C7B", "#DA6A9B", "#F294B9", "#FBC5DA", "#FFECF4"]
+    }
+  }
+}

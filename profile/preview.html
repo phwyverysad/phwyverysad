@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WORANAT · profile cards preview</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html { background: #130b11; }
+  body {
+    margin: 0;
+    color: #fff0f6;
+    background:
+      radial-gradient(1100px 520px at 12% -10%, rgba(242, 160, 192, .20), transparent 60%),
+      radial-gradient(900px 500px at 95% 0%, rgba(255, 166, 200, .12), transparent 55%),
+      #130b11;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1880px; margin: 0 auto; padding: 28px 20px 64px; }
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 36px;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 26px;
+  }
+  .eyebrow {
+    margin: 0 0 10px;
+    color: #ffafd0;
+    font: 700 12px/1.4 ui-monospace, "Cascadia Code", Consolas, monospace;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 { margin: 0 0 10px; font-size: clamp(28px, 3.4vw, 46px); line-height: 1.05; letter-spacing: -.02em; }
+  .lede { margin: 0; max-width: 850px; color: #cfacbe; font-size: 15px; line-height: 1.65; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 11px; border-radius: 999px;
+    border: 1px solid #432b3c; background: #21151f;
+    color: #f3dbe7; font: 600 12px/1.2 ui-monospace, "Cascadia Code", Consolas, monospace;
+  }
+  .pill b { color: #ffb3d2; font-weight: 700; }
+  .jump { display: flex; gap: 10px; flex-wrap: wrap; }
+  .jump a {
+    text-decoration: none; padding: 10px 15px; border-radius: 10px;
+    border: 1px solid #482e40; background: #20141e;
+    font: 700 12px/1 ui-monospace, "Cascadia Code", Consolas, monospace; letter-spacing: .08em;
+  }
+  .jump a:hover { border-color: #ffa6c8; }
+  pre.commands {
+    margin: 0 0 24px; padding: 16px 18px; overflow-x: auto;
+    background: #1b1119; border: 1px solid #3a2434; border-radius: 14px;
+    color: #f8e3ee; font: 13px/1.75 ui-monospace, "Cascadia Code", Consolas, monospace;
+  }
+  pre.commands .c { color: #b08c9f; }
+  pre.commands .k { color: #ffa6c8; }
+  .panels { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; justify-content: center; }
+  .theme-panel { padding: 18px 20px 26px; border-radius: 18px; max-width: 100%; }
+  .theme-panel.light { background: #ffffff; color: #4a2438; border: 1px solid #f4d8e3; }
+  .theme-panel.dark { background: #140b12; color: #fff0f6; border: 1px solid #3a2232; }
+  .panel-label {
+    display: flex; align-items: center; gap: 9px; margin: 0 0 14px;
+    font: 700 12px/1.2 ui-monospace, "Cascadia Code", Consolas, monospace; letter-spacing: .12em;
+  }
+  .panel-dot { width: 9px; height: 9px; border-radius: 3px; background: #e5729f; display: inline-block; }
+  .theme-panel.light .panel-label { color: #8f5872; }
+  .theme-panel.dark .panel-label { color: #c59bb0; }
+  .readme { width: 860px; max-width: 100%; margin: 0 auto; }
+  .readme .full { margin: 0 0 14px; }
+  .readme .full img { display: block; width: 100%; height: auto; }
+  .readme .full > a { display: block; }
+  .readme .row { display: flex; flex-wrap: nowrap; justify-content: center; align-items: flex-start; gap: 4px; margin: 0 0 14px; }
+  .readme .row > a { display: contents; }
+  .readme .row img { display: block; height: auto; flex: 0 1 auto; min-width: 0; }
+  .readme > :last-child { margin-bottom: 0; }
+  footer.note { margin-top: 26px; color: #b28fa3; font-size: 12.5px; line-height: 1.7; text-align: center; }
+  footer.note code { color: #f8d6e5; }
+  @media (max-width: 960px) { .readme { width: 100%; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Local preview · GitHub README column = 860 px</p>
+      <h1>WORANAT / profile cards</h1>
+      <p class="lede">Every card in both themes, laid out at the width GitHub renders a profile README. The SVGs contain no JavaScript, no hover states and no external assets — only embedded WOFF2 subsets and CSS <code>@keyframes</code>.</p>
+      <div class="pills">
+        <span class="pill"><b>30</b> SVG files</span>
+        <span class="pill"><b>2</b> themes</span>
+        <span class="pill"><b>GITHUB DATA</b> live</span>
+        <span class="pill"><b>860 px</b> README column</span>
+      </div>
+    </div>
+    <nav class="jump" aria-label="Theme sections">
+      <a href="#light">LIGHT ↓</a>
+      <a href="#dark">DARK ↓</a>
+    </nav>
+  </header>
+
+  <pre class="commands"><code><span class="c"># Option 1 — open the local file directly (Windows / PowerShell)</span>
+<span class="k">Start-Process</span> profile\preview.html
+
+<span class="c"># Option 2 — serve locally, then open http://localhost:8080/preview.html</span>
+<span class="k">python</span> -m http.server 8080 --directory profile</code></pre>
+
+  <div class="panels">
+<section class="theme-panel light" data-theme="light" id="light">
+  <div class="panel-label"><span class="panel-dot"></span>LIGHT · prefers-color-scheme: light</div>
+  <div class="readme">
+<div class="full">
+  <img src="cards/header-light.svg" alt="GitHub profile header for WORANAT. Windows desktop &amp; systems developer building lightweight utilities, AI/OCR tools, and Rust/C++ apps. Location: Phatthalung, Thailand." width="100%">
+</div>
+<div class="full">
+  <img src="cards/about-light.svg" alt="Git log for WORANAT: Migrating Electron apps to Tauri (Rust) with lean optimizations (HEAD -&gt; main), 2026-12; Building a Rust Windows gaming performance optimizer, 2026-12; Shipped rust_screen_translate (31.25 MB, DirectML OCR), 2026-11; Published SnapMind AI desktop snipping assistant, 2026-08." width="100%">
+</div>
+<div class="full">
+  <img src="cards/stack-light.svg" alt="Technology stack with 16 tools: Rust, C++, C#, Python, TypeScript, PowerShell, Tauri, Qt, WebView2, ONNX, Git, GitHub Actions, Node.js, HTML5, CSS3, Windows." width="100%">
+</div>
+<div class="row">
+  <img src="cards/stats-light.svg" alt="GitHub statistics: 990 commits, 0 pull requests, 0 issues, 0 stars, 39 repositories." width="49%">
+  <img src="cards/languages-light.svg" alt="Most-used programming languages by code size: JavaScript 21%, Go 19%, TypeScript 15%, PowerShell 9%, C# 9%, HTML 8%, Other 19%." width="49%">
+</div>
+<div class="full">
+  <img src="cards/streak-light.svg" alt="Contribution calendar for the last year: 1,029 contributions across 96 active days, current streak 0 days, longest streak 17 days." width="100%">
+</div>
+<div class="full">
+  <img src="cards/projects-heading-light.svg" alt="Projects — 4 selected builds." width="100%">
+</div>
+<div class="row">
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/project-01-snapmind-ai-light.svg" alt="SnapMind AI — Windows desktop AI screen-snipping &amp; quick-text assistant. Main language C++. Tags: Qt6, WebView2, Win32." width="49%">
+  </a>
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/project-02-rust-screen-translate-light.svg" alt="rust_screen_translate — System-tray OCR screen translator optimized to 31.25 MB. Main language Rust. Tags: DirectML, ONNX, Windows." width="49%">
+  </a>
+</div>
+<div class="row">
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/project-03-opengameboost-rust-light.svg" alt="OpenGameBoost-Rust — Low-latency Windows gaming optimizer via Registry &amp; PowerShell. Main language Rust. Tags: Performance, Win32, PowerPlan." width="49%">
+  </a>
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/project-04-robloxoverlay-light.svg" alt="RobloxOverlay — Borderless Windows system-tray FPS and ping overlay. Main language C++. Tags: Overlay, Gaming, Tray." width="49%">
+  </a>
+</div>
+<div class="row">
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/link-github-light.svg" alt="GitHub link — @phwyverysad." width="31%">
+  </a>
+  <a href="https://www.instagram.com/phwyverysad">
+    <img src="cards/link-instagram-light.svg" alt="Instagram link — @phwyverysad." width="31%">
+  </a>
+  <a href="mailto:phwyverysad@gmail.com">
+    <img src="cards/link-email-light.svg" alt="Email link — phwyverysad@gmail.com." width="31%">
+  </a>
+</div>
+<div class="full">
+  <img src="cards/footer-light.svg" alt="Terminal footer: git push origin main, the square progress bar fills completely, then reports Everything up-to-date." width="100%">
+</div>
+  </div>
+</section>
+<section class="theme-panel dark" data-theme="dark" id="dark">
+  <div class="panel-label"><span class="panel-dot"></span>DARK · prefers-color-scheme: dark</div>
+  <div class="readme">
+<div class="full">
+  <img src="cards/header-dark.svg" alt="GitHub profile header for WORANAT. Windows desktop &amp; systems developer building lightweight utilities, AI/OCR tools, and Rust/C++ apps. Location: Phatthalung, Thailand." width="100%">
+</div>
+<div class="full">
+  <img src="cards/about-dark.svg" alt="Git log for WORANAT: Migrating Electron apps to Tauri (Rust) with lean optimizations (HEAD -&gt; main), 2026-12; Building a Rust Windows gaming performance optimizer, 2026-12; Shipped rust_screen_translate (31.25 MB, DirectML OCR), 2026-11; Published SnapMind AI desktop snipping assistant, 2026-08." width="100%">
+</div>
+<div class="full">
+  <img src="cards/stack-dark.svg" alt="Technology stack with 16 tools: Rust, C++, C#, Python, TypeScript, PowerShell, Tauri, Qt, WebView2, ONNX, Git, GitHub Actions, Node.js, HTML5, CSS3, Windows." width="100%">
+</div>
+<div class="row">
+  <img src="cards/stats-dark.svg" alt="GitHub statistics: 990 commits, 0 pull requests, 0 issues, 0 stars, 39 repositories." width="49%">
+  <img src="cards/languages-dark.svg" alt="Most-used programming languages by code size: JavaScript 21%, Go 19%, TypeScript 15%, PowerShell 9%, C# 9%, HTML 8%, Other 19%." width="49%">
+</div>
+<div class="full">
+  <img src="cards/streak-dark.svg" alt="Contribution calendar for the last year: 1,029 contributions across 96 active days, current streak 0 days, longest streak 17 days." width="100%">
+</div>
+<div class="full">
+  <img src="cards/projects-heading-dark.svg" alt="Projects — 4 selected builds." width="100%">
+</div>
+<div class="row">
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/project-01-snapmind-ai-dark.svg" alt="SnapMind AI — Windows desktop AI screen-snipping &amp; quick-text assistant. Main language C++. Tags: Qt6, WebView2, Win32." width="49%">
+  </a>
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/project-02-rust-screen-translate-dark.svg" alt="rust_screen_translate — System-tray OCR screen translator optimized to 31.25 MB. Main language Rust. Tags: DirectML, ONNX, Windows." width="49%">
+  </a>
+</div>
+<div class="row">
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/project-03-opengameboost-rust-dark.svg" alt="OpenGameBoost-Rust — Low-latency Windows gaming optimizer via Registry &amp; PowerShell. Main language Rust. Tags: Performance, Win32, PowerPlan." width="49%">
+  </a>
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/project-04-robloxoverlay-dark.svg" alt="RobloxOverlay — Borderless Windows system-tray FPS and ping overlay. Main language C++. Tags: Overlay, Gaming, Tray." width="49%">
+  </a>
+</div>
+<div class="row">
+  <a href="https://github.com/phwyverysad">
+    <img src="cards/link-github-dark.svg" alt="GitHub link — @phwyverysad." width="31%">
+  </a>
+  <a href="https://www.instagram.com/phwyverysad">
+    <img src="cards/link-instagram-dark.svg" alt="Instagram link — @phwyverysad." width="31%">
+  </a>
+  <a href="mailto:phwyverysad@gmail.com">
+    <img src="cards/link-email-dark.svg" alt="Email link — phwyverysad@gmail.com." width="31%">
+  </a>
+</div>
+<div class="full">
+  <img src="cards/footer-dark.svg" alt="Terminal footer: git push origin main, the square progress bar fills completely, then reports Everything up-to-date." width="100%">
+</div>
+  </div>
+</section>
+  </div>
+
+  <footer class="note">
+    Data source: Live public GitHub data from profile/data/github.json. Link widths: 3 active link cards at width=&quot;31%&quot; (empty URLs are skipped automatically; 4 links → 23%).<br>
+    README.md uses <code>&lt;picture&gt;</code> with <code>(prefers-color-scheme: dark)</code> and <code>(prefers-color-scheme: light)</code>; this page shows both themes side by side.
+  </footer>
+</div>
+</body>
+</html>
