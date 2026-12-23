@@ -20,19 +20,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" alt="GitHub statistics: 992 commits, 0 pull requests, 0 issues, 0 stars, 40 repositories." width="49%">
+    <img src="profile/cards/stats-light.svg" alt="GitHub statistics: 988 commits, 0 pull requests, 0 issues, 0 stars, 39 repositories." width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-    <img src="profile/cards/languages-light.svg" alt="Most-used programming languages by code size: JavaScript 21%, Go 19%, TypeScript 15%, PowerShell 9%, C# 9%, HTML 8%, Other 19%." width="49%">
+    <img src="profile/cards/languages-light.svg" alt="Most-used programming languages by code size: JavaScript 22%, Go 19%, TypeScript 15%, PowerShell 9%, C# 9%, HTML 8%, Other 18%." width="49%">
   </picture>
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last year: 1,032 contributions across 100 active days, current streak 1 days, longest streak 17 days." width="100%">
+  <img src="profile/cards/streak-light.svg" alt="Contribution calendar for the last year: 1,027 contributions across 98 active days, current streak 1 days, longest streak 17 days." width="100%">
 </picture>
 
 <picture>
